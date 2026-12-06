@@ -1,0 +1,5 @@
+[
+  {"q": "Quels sont les horaires de la bibliothèque de la faculté ?", "a": "Exemple de réponse en cache : du lundi au samedi, 8h–18h (à remplacer par les vraies informations)."},
+  {"q": "Comment réinitialiser mon mot de passe de l'ENT ?", "a": "Exemple de réponse en cache : via le lien « Mot de passe oublié » de la page de connexion (à adapter)."},
+  {"q": "Qu'est-ce que Think 404 ?", "a": "Think 404 choisit, pour chaque question, la façon la plus sobre d'obtenir une réponse de qualité : sans LLM si possible, sinon avec le modèle le plus sobre qui suffit."}
+]

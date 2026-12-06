@@ -1,0 +1,2 @@
+# Installation simple (et Streamlit Cloud) : installe le package et ses dépendances
+-e .
